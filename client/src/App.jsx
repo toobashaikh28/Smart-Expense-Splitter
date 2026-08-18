@@ -3,10 +3,11 @@ import axios from "axios";
 
 const App = () => {
   const [status, setStatus] = useState("Loading...");
+  const API_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
 
   useEffect(() => {
     axios
-      .get("http://localhost:5000/api/health")
+      .get(`${API_URL}/api/health`)
       .then((res) => setStatus(res.data.message))
       .catch((err) => setStatus("Error connecting to server"));
   }, [])
