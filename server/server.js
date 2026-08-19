@@ -4,7 +4,7 @@ dns.setDefaultResultOrder("ipv4first");
 import express from "express"
 import dotenv from "dotenv"
 import cors from "cors"
-import connectDB from "./server/config/db.js"
+import connectDB from "./config/db.js"
 
 dotenv.config()
 
